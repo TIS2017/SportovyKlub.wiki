@@ -1,0 +1,4 @@
+Projekt Registračný systém pre športový klub na predmete Tvorba informačných systémov 2017/2018
+
+* [[Stretnutia vývojárov]]
+* [[Stretnutia s cvičiacim]]
