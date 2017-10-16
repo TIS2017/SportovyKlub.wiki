@@ -1,0 +1,19 @@
+Dátum: 16.10.2017
+
+Prítomní: Martina Ďuricová, Izabela Dobšovičová, Lívia Staškovičová, Gabriela Slaninková, cvičiaci
+
+Agenda:
+
+# podanie správy o činnosti za uplynulé obdobie
+# stav dokumentov
+# úlohy do ďalšieho obdobia
+
+Priebeh stretnutia:
+
+1. Izabela - práca s požiadavkami, editovanie zápisu zo stretnutia do zadávateľom,
+Martina - komunikovala s cvičiacim a zadávateľom, spracovala pripomienky cvičiaceho, podieľala sa na tvorbe prvej verzie požiadaviek, najmä 3. časť, Gabriela - kontrolovala dokumenty A, B, pracovala na konkrétnych požiadavkách v C, riadila prácu, Lívia - vytvorila prvé verzie dokumentov A, B, a úvodné kap. kat. požiadaviek
+
+2. výborne, čakáme na odozvu od zadávateľa
+
+3. pripraviť sa na výstupy z časti návrh a testovať technológie - diakritika, responzívnosť, model databázy ako zobraziť, ako urobíte návrh gui, preštudovať zdrojový kód - spracovať si zoznam súborov a funkcií časť D v návrhu bude zoznam zmien súborov/funkcií pre kaŽdú požiadavku z katalógu poŽiadaviek.
+
