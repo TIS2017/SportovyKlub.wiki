@@ -1,0 +1,30 @@
+Dátum: 21.10.2017 
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Spracovanie a prejdenie si poznámok zo stretnutia s cvičiacim.
+# Preskúmanie kódu, kódovanie databázy, diakritika.
+# Rozdelenie úloh na spracovanie a prípravu dokumentu Návrh.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1. Spracovanie a prejdenie si poznámok zo stretnutia zo zadávateľom:<br>
+Gabika a Martina zapisovali poznámky na stretnutí s cvičiacim a na stretnutí sme si ich upravené spolu pozreli.
+Rozprávali sme sa o dokumente Návrh, o jeho častiach, obsahu jednotlivých častí.
+
+2. Preskúmanie kódu, kódovanie databázy, diakritika:<br>
+Postupne sme si prezerali kód projektu, aby sme sa dostali do obrazu, že kde sa čo nachádza a zapisovali si poznámky k požiadavkám - miesto v kóde, kde ich budeme prerábať/implementovať. Taktiež sme pozreli kódovanie databázy aj php kódu. V obidvoch prípadoch je to UTF-8. Ďalej budeme skúmať, kde sa nachádza problém v zlom kódovaní a neprijímaní poznámky s diakritikou.
+
+3. Rozdelenie úloh na spracovanie a prípravu dokumentu Návrh:<br>
+Izabela + Martina - dizajn projektu, screenshoty
+Gabika + Livka - naštudovanie tvorby modelov
+ 
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* vytvoriť nový ISSUE - analýza technológií
+* vložiť do GitHub-u výsledný dokument - Katalóg požiadaviek po schválení zadávateľa.
+* pracovanie na dokumentoch A,B,C,D - Návrh.
+* stretnúť sa v pondelok 23.10.2017, 15:30 s cvičiacim 
+
