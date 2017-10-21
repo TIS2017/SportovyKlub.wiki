@@ -21,7 +21,7 @@ Postupne sme si prezerali kód projektu, aby sme sa dostali do obrazu, že kde s
 3. Rozdelenie úloh na spracovanie a prípravu dokumentu Návrh:<br>
 Izabela + Martina - dizajn projektu, screenshoty
 Gabika + Livka - naštudovanie tvorby modelov
- 
+
 4. Naplánovanie úloh do ďalšieho stretnutia:<br>
 * vytvoriť nový ISSUE - analýza technológií
 * vložiť do GitHub-u výsledný dokument - Katalóg požiadaviek po schválení zadávateľa.
