@@ -1,0 +1,24 @@
+Dátum: 3.11.2017 
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Zhodnotenie práce v dokumente Návrh.
+# Poslanie Návrhu dizajnu zadávateľovi.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1. Zhodnotenie práce v dokumente Návrh:<br>
+Martina + Izabela pracovali na úprave dizajnu stránky podľa požiadaviek zadávateľa. Menili rozhranie priamo v kóde a následne stránky fotili. Izabela prepisovala kód a fotila stránky, Martina mala na starosti kontrolu úprav podľa predstáv zadávateľa, následne fotky zapracovala do dokumentu návrhu dizajnu.
+Gabika + Livka vytvorili dátový model a popis k nemu. Ďalej spravili use-case diagram s popisom a 2 sekvenčné diagramy.
+
+2. Odsúhlasenie Návrhu dizajnu pre zadávateľa:<br>
+Návrh úpravy dizajnu stránky sme poslali zadávateľovi na zhodnotenie. Čakáme na jeho vyjadrenie. V prípade pripomienok, ak sme niečo zle pochopili, upravili, dizajn zmeníme podľa jeho predstáv.
+
+
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* pracovanie na dokumentoch A,B,C,D - Návrh.
+* stretnúť sa v pondelok 6.11.2017, 15:30 s cvičiacim 
+
