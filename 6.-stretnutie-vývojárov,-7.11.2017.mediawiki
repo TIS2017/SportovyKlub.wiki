@@ -13,11 +13,8 @@ Priebeh stretnutia:<br>
 Zadávateľ nám napísal pár pripomienok - niektoré zapracujeme, niektoré vznikli nepochopením, ktoré sa dodatočne v dokumente bližšie vysvetlia, aby nevzniklo ďalšie nedorozumenie.<br>
 
 2. Zhodnotenie práce v dokumente Návrh:<br>
-Martina + Izabela zapracujú pripomienky od zadávateľa do Návrhu dizajnu. Izabela má na starosti kódenie zmien a photoshop. Martina kontroluje, či sa všetko zapracovalo presne podľa podmienok zadávateľa. Následne dokument upraví podľa zmien a pošle zadávateľovi na schválenie.
-
-Gabika má na starosti úpravu use-case diagramu a 2 sekvenčných diagramov. 
+Martina + Izabela zapracujú pripomienky od zadávateľa do Návrhu dizajnu. Izabela má na starosti kódenie zmien a photoshop. Martina kontroluje, či sa všetko zapracovalo presne podľa podmienok zadávateľa. Následne dokument upraví podľa zmien a pošle zadávateľovi na schválenie. Gabika má na starosti úpravu use-case diagramu a 2 sekvenčných diagramov. 
 Lívia má na starosti úpravu dátového modelu, texty v dokumente (s ktorými jej po skončení našich častí pomôžeme).<br>
-
 
 4. Naplánovanie úloh do ďalšieho stretnutia:<br>
 * pracovanie na dokumentoch A,B,C,D - Návrh.
