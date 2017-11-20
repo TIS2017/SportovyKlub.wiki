@@ -1,0 +1,27 @@
+Dátum: 15.11.2017 
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Dokončovanie dokumentu Návrh
+# Nahratie plnej nenaformátovanej verzie do gitu.
+# Formátovanie, nahratie naformátovanej verzie do gitu.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1.Dokončovanie dokumentu Návrh:<br>
+Martina + Izabela - dokumentácia štruktúry kódu, jednotlivých .php súborov, vymenovanie funkcií, kde a čo budeme upravovať
+Lívia + Gabika - dorábali popisy k diagramom, usporiadavali a pomenovávali časti dokumentu, prepisovali niektoré spoznámkované časti do viet.
+
+2. Nahratie plnej nenaformátovanej verzie do gitu:<br>
+Do gitu sme nahrali nenaformátovanú plnú verziu dokumentu Návrh. 
+
+3. Formátovanie, nahratie naformátovanej verzie do gitu:
+Gabika výsledný dokument naformátovana a vložila do gitu.
+
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* po schválení dokumentu začať s implementáciou
+* stretnúť sa v pondelok 20.11.2017, 15:30 s cvičiacim 
+
