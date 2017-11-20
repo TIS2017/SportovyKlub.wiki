@@ -1,0 +1,18 @@
+Dátum: 6.11.2017
+
+Prítomní: Martina Ďuricová, Izabela Dobšovičová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+
+# podanie správy o činnosti za uplynulé obdobie
+# stav dokumentov
+# úlohy do ďalšieho obdobia
+
+Priebeh stretnutia:
+
+1. Lívia - vytvorila dátový model a popis, tajný use-case, kompletizovala návrh, Martina - dokumentovala štruktúru kódu, čo sa ide meniť, Gabriela - kompletizovala návrh, sekvenčné diagramy a spolupracovala na use-case, Izabela - spracovávala pripomienky a pracovala na kóde spolu s Martinou.
+
+2. návrh je pekný, vyhovuje, Lívia má pár drobností, ktoré môžete upraviť.
+
+3. Rozdeliť celkovú prácu zo záverečnej časti návrhu na "jednohupky" - každá obsahuje nejakú skupinu úprav, ktoré vedú k ucelenej pridanej funkcionalite. Takéto funkcionality si potom rozdeľte medzi seba, kto dostane čo na starosti.
+Vytvorte testovacie scenáre.
