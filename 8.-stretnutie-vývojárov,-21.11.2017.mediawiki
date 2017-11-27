@@ -1,0 +1,27 @@
+Dátum: 21.11.2017 
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Zapracovanie pripomienok cvičiaceho do dokumentu Návrh.
+# Vytváranie testovacích scenárov.
+# Upratovanie git-u, hľadanie hesla do databázy.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1.Zapracovanie pripomienok cvičiaceho do dokumentu Návrh:<br>
+Lívia zapracovala pripomienky cvičiaceho do dokumentu Návrh.
+
+2. Vytváranie testovacích scenárov:<br>
+Gabika vytvorila testovavie scenáre pre kontrolu aplikácie. Izabela + Martina - kontrola testovacích scenárov.
+
+3. Upratovanie git-u, hľadanie hesla do databázy:
+Izabela vytvorila pull request z vetvy GabikaNavrh do Mastera.
+Martina + Izabela hľadali heslo do databázy v zdrojovom kóde aplikácie, nenašli.
+
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* po schválení dokumentu a testovacích scenárov začať s implementáciou
+* stretnúť sa v pondelok 27.11.2017, 15:30 s cvičiacim, prediskutovať heslo k databáze, vložiť zdrojový kód do git-u
+
