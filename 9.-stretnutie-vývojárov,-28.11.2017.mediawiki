@@ -15,10 +15,10 @@ Priebeh stretnutia:
 1.Spracovanie poznámok zo stretnutia:<br>
 Lívia zapracovala pripomienky cvičiaceho zo stretnutia s cvičiacim v pondelok 27.11.2017 a poslala to celému tímu.
 
-2. tvorenie ukončenýh issues:<br>
+2. Zatvorenie ukončenýh issues:<br>
 Na gite sme pozatvárali už ukončené issues.
 
-3. URozdelenie úloh na implementáciu:<br>
+3. Rozdelenie úloh na implementáciu:<br>
 Gabika vytvorila dokument, v ktorom rozdelila implementáciu na jednotlivé časti - migračný script + 4 väčšie celky, ktoré sme si postupne porozdeľovali, každá po jednom. 
 
 4. Náplánovanie si teamviewe stretnutia na vytvorenie migračného scriptu:<br>
