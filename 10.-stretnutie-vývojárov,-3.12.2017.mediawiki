@@ -1,0 +1,24 @@
+Dátum: 3.12.2017
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Vytvorenie stretnutia na teamvieweri.
+# Vytvorenie novej databázy.
+# Napĺňanie tabuliek dátami zo starej databázy.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1.Vytvorenie stretnutia na teamviewei:<br>
+Pomocou programu teamviewer sme sa spojili všetky 4 cez internet. 
+
+2. Vytvorenie novej databázy:<br>
+Pomocou create scriptu sme si vytvorili novú databázu s nami upravenými/pridánými tabuľkami, stĺpcami a zmenami v typoch jednotlivých stĺpcov. Tieto zmeny boli podľa nás nevyhnuté pre našu implementáciu + pomohli upratať kód, ktorý bol v zlom stave. Tiež sme menili názvy a typ pomenovania jednotlivých tabuliek, keďže názvy neboli formovo jednotné - niektoré boli s celé veľkými písmenami, iné zasa s malými, čo bolo neprehľadné a mätúce.
+
+3. Napĺňanie tabuliek dátami zo starej databázy:<br>
+Pomocou starej databázy, na ktorú sme sa pripájali sme napĺňali jednotlivé tabuľky dátami v novej databáze. 
+
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* stretnúť sa v pondelok 4.12.2017, 15:30 s cvičiacim
