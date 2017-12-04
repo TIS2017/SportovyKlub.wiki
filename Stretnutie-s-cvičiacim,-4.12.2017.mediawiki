@@ -1,0 +1,18 @@
+Dátum: 4.12.2017
+
+Prítomní: Martina Ďuricová, Izabela Dobšovičová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+
+# podanie správy o činnosti za uplynulé obdobie
+# stav dokumentov
+# úlohy do ďalšieho obdobia
+
+Priebeh stretnutia:
+
+1. všetci - migračný skript, Gabika - podrobné rozdelenie implementácie
+
+2. branche, ktore su mergenute do mastera zrusite, na implementaciu si vytvarajte branch pre kazdu novu vec a merge do mastera cez pullrequest. pridat CSS do implementacie - kto bude moct si to vezme.
+pictures alebo fotky? druhe zmazat.
+
+3. stretnutie o dva tyzdne, vtedy uz system funguje, je otestovany a dokoncuje sa dokumentacia. :)
