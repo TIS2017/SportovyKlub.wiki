@@ -1,0 +1,24 @@
+Dátum: 12.12.2017
+
+Prítomní: Izabela Dobšovičová, Martina Ďuricová, Gabriela Slaninková, Lívia Staškovičová
+
+Agenda:
+# Rozdelenie práce - implementácia.
+# Vytvorenie vlastných issue.
+# Úprava migračného scriptu databázy.
+# Naplánovanie úloh do ďalšieho stretnutia.
+
+
+Priebeh stretnutia:
+
+1.Rozdelenie práce - implementácia:<br>
+Gabika vytvorila dokument, v ktorom bola implementácia rozdelená na 4 časti + veci spoločné. Každá sme si zobrali jednu časť.
+
+2. Vytvorenie vlastných issue:<br>
+Na githube sme si každá vytvorila svoje issue slúžiace na komunikáciu ohľadom našich častí implementácie.
+
+3. Úprava migračného scriptu databázy:<br>
+Upravovanie migračného scriptu. Vytvorenie tabuľky kategorie_pre, vymazávanie nepotrebných starých id-čiek, ktoré slúžia na premigrovanie dát zo starej databázy do novej a neskôr už niesú potrebné.
+
+4. Naplánovanie úloh do ďalšieho stretnutia:<br>
+* stretnúť sa v pondelok 18.12.2017, 15:30 s cvičiacim
